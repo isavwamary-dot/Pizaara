@@ -1,0 +1,11 @@
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.links{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-decoration: none;
+    gap: 10em;
+}
